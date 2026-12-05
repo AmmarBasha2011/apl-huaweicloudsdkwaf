@@ -1,0 +1,20 @@
+{
+  "name": "huaweicloudsdkwaf",
+  "package": "huaweicloudsdkwaf",
+  "version": "1.0.0",
+  "title": "مكتبة huaweicloudsdkwaf — مكتبة huaweicloudsdkwaf للغة APL للغة APL",
+  "description": "مكتبة huaweicloudsdkwaf للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkwaf.",
+  "entry": "huaweicloudsdkwaf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "huaweicloudsdkwaf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "huaweicloudsdkwaf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-huaweicloudsdkwaf"
+}
