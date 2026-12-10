@@ -3,7 +3,7 @@
  "package": "huaweicloudsdkwaf",
  "version": "1.0.0",
  "title": "مكتبة huaweicloudsdkwaf للغة APL",
- "description": "مكتبة huaweicloudsdkwaf للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdkwaf.",
+ "description": "جدار حماية تطبيقات الويب WAF من هواوي بأسماء عربية: إضافة الصور والمناطق.",
  "entry": "huaweicloudsdkwaf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
